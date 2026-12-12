@@ -15,6 +15,17 @@ Critical Information
 Action Items
 Simplified Explanations
 
+📸 Application Screenshots
+
+ Homepage
+![BriefReady Homepage](./screenshots/Homepage.png)
+
+ Requirement Input Page
+![Requirement Input](./screenshots/inputpage.jpeg)
+
+ AI Analysis Results
+![BriefReady Analysis Results](./screenshots/output.jpeg)
+
 ✨ Key Features
 
 📄 Document Upload – Upload supported document formats.
