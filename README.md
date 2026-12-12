@@ -21,7 +21,7 @@ Simplified Explanations
 ![BriefReady Homepage](./screenshots/Homepage.png)
 
  Requirement Input Page
-![Requirement Input](./screenshots/inputpage.jpeg)
+![Requirement Input](./screenshots/input.jpeg)
 
  AI Analysis Results
 ![BriefReady Analysis Results](./screenshots/output.jpeg)
