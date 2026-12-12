@@ -55,7 +55,7 @@ This gives users a clearer picture of their project before development starts.
 
 ### 📝 Requirement Input Page
 
-![BriefReady Requirement Input](./screenshots/inputpage.jpeg)
+![BriefReady Requirement Input](./screenshots/input.jpeg)
 
 ### 📊 AI Analysis Results
 
