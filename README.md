@@ -1,106 +1,290 @@
-BriefReady 🚀
-Understand More. Read Less. Be Ready.
-BriefReady is an AI-powered document intelligence platform designed to transform lengthy and complex documents into concise, structured, and easy-to-understand briefs.
-It helps users save time, identify important information, and focus on what truly matters.
-🎯 Problem Statement
-People often struggle to understand lengthy PDFs, research papers, reports, and other documents. Finding important information manually takes time and effort.
-BriefReady aims to simplify this process using AI-powered document analysis and summarization.
-💡 Our Solution
-BriefReady converts complex documents into structured briefs containing:
+# 🚀 BriefReady
 
-Executive Summary
-Key Points
-Important Findings
-Critical Information
-Action Items
-Simplified Explanations
+### Understand More. Read Less. Be Ready.
 
-📸 Application Screenshots
+**From vague project requests to development-ready requirements.**
 
- Homepage
+<p align="center">
+  <a href="https://briefready-ochre-eight.vercel.app/"><b>🌐 LIVE DEMO — TRY BRIEFREADY</b></a> |
+  <a href="https://github.com/Aryan-Shelar/briefready"><b>💻 GitHub Repository</b></a>
+</p>
+
+BriefReady is an AI-powered project requirement intelligence platform designed to transform unstructured project descriptions and supported documents into clear, structured requirement analysis.
+
+It helps developers, students, freelancers, and teams understand what a project actually requires before development begins.
+
+**Our goal is simple: reduce assumptions, identify missing information, and bring clarity before writing code.**
+
+---
+
+## 🎯 Problem Statement
+
+Many projects begin with vague or incomplete requirements.
+
+Instructions such as "Build a modern website with all necessary features" may sound simple, but they leave important questions unanswered:
+
+- What exactly should the website do?
+- Which features are required?
+- What are the project constraints?
+- What information is still missing?
+- Which details need clarification?
+
+Starting development without answering these questions can lead to misunderstandings, scope changes, wasted time, and unnecessary rework.
+
+## 💡 Our Solution
+
+BriefReady uses AI to analyze project descriptions and supported documents, identifying what is clearly specified and what needs attention.
+
+It organizes the analysis into three categories:
+
+- ✅ **Confirmed** – Requirements explicitly stated in the input.
+- ⚠️ **Unclear** – Requirements that are vague or need clarification.
+- ❌ **Missing** – Important information that has not been provided.
+
+BriefReady also categorizes findings into areas such as features, deliverables, constraints, dates, responsibilities, and content.
+
+This gives users a clearer picture of their project before development starts.
+
+---
+
+## 📸 Application Screenshots
+
+### 🏠 Homepage
+
 ![BriefReady Homepage](./screenshots/Homepage.png)
 
- Requirement Input Page
-![Requirement Input](./screenshots/input.jpeg)
+### 📝 Requirement Input Page
 
- AI Analysis Results
+![BriefReady Requirement Input](./screenshots/inputpage.jpeg)
+
+### 📊 AI Analysis Results
+
 ![BriefReady Analysis Results](./screenshots/output.jpeg)
 
-✨ Key Features
+---
 
-📄 Document Upload – Upload supported document formats.
-🤖 AI-Powered Summarization – Generate concise summaries.
-🔍 Key Point Extraction – Identify important information.
-📊 Structured Brief Generation – Organize content into readable sections.
-⚡ Fast Document Analysis – Reduce manual reading time.
-📁 Document Management – Access and manage processed documents.
+## ✨ Key Features
 
-🛠️ Technology Stack
-Frontend
+- 📝 **Project Requirement Analysis** – Analyze project descriptions written in natural language.
+- 📄 **Document Upload** – Provide supported documents for AI-powered requirement analysis.
+- 🤖 **AI-Powered Processing** – Use Google Gemini to analyze project information.
+- ✅ **Confirmed Requirements** – Identify details explicitly mentioned in the input.
+- ⚠️ **Unclear Requirements** – Detect vague information that needs clarification.
+- ❌ **Missing Requirements** – Highlight important information that has not been provided.
+- 🔍 **Requirement Categorization** – Organize findings into features, deliverables, constraints, dates, responsibilities, and more.
+- 📊 **Structured Results** – Display analysis in a clear and organized interface.
 
-Next.js
-React.js
-TypeScript
-Tailwind CSS
+## 🌟 Why BriefReady?
 
-UI & Animations
+General-purpose AI tools can also analyze project requirements. BriefReady focuses on making this particular process easier and more consistent.
 
-Three.js
-Framer Motion
-Lucide Icons
+| General AI Tools | BriefReady |
+|---|---|
+| General-purpose conversations | Purpose-built requirement analysis |
+| Users need to structure prompts and results | Dedicated analysis workflow |
+| Output format depends on the prompt | Confirmed / Unclear / Missing classification |
+| Users organize findings themselves | Categorized requirement findings |
 
-Backend & AI
+**BriefReady helps turn project understanding into a structured first step toward development.**
 
-Add the actual backend framework and AI provider used in your implementation.
+---
 
-⚙️ Installation and Setup
-1. Clone the Repository
-git clone YOUR_GITHUB_REPOSITORY_URL
+## 🛠️ Technology Stack
 
-2. Navigate to the Project
-cd BriefReady
+### Frontend
+- Next.js 16
+- React.js
+- TypeScript
+- Tailwind CSS
 
-3. Install Dependencies
-npm install
+### UI & Animations
+- Framer Motion
+- Three.js
+- Lucide Icons
 
-4. Configure Environment Variables
-Create a .env.local file and add the required environment variables.
-Refer to .env.example if available.
-5. Run the Development Server
-npm run dev
+### Backend & AI
+- Node.js
+- Express.js
+- TypeScript
+- Google Gemini API
+- Zod for schema validation
 
-Open http://localhost:3000 in your browser.
-📂 Project Structure
-BriefReady/
+### Tools & Deployment
+- Git and GitHub
+- pnpm
+- Vercel
+
+---
+
+## ⚙️ How It Works
+
+1. **User Input:** Enter a project description or provide a supported document.
+2. **Backend Processing:** The Express.js backend receives and processes the input.
+3. **AI Analysis:** Google Gemini analyzes the project requirements.
+4. **Validation:** Zod validates the structured analysis response.
+5. **Results:** The frontend displays categorized findings for the user.
+
+### System Architecture
+
+```text
+              USER
+                |
+                v
+        NEXT.JS FRONTEND
+                |
+                v
+       EXPRESS.JS BACKEND
+                |
+                v
+         INPUT PROCESSING
+                |
+                v
+        GOOGLE GEMINI API
+                |
+                v
+       STRUCTURED AI OUTPUT
+                |
+                v
+         ZOD VALIDATION
+                |
+                v
+        ANALYSIS RESULTS
+                |
+                v
+              USER
+```
+
+---
+
+## ⚙️ Installation and Setup
+
+### Prerequisites
+- Node.js
+- pnpm
+- Google Gemini API key
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Aryan-Shelar/briefready.git
+cd briefready
+```
+
+### 2. Set Up the Backend
+
+```bash
+cd backend
+pnpm install
+```
+
+Create a `.env` file inside the backend folder:
+
+```env
+PORT=4000
+FRONTEND_ORIGIN=http://localhost:3000
+GEMINI_API_KEY=your_gemini_api_key
+GEMINI_MODEL=your_gemini_model
+```
+
+Start the backend:
+
+```bash
+pnpm dev
+```
+
+### 3. Set Up the Frontend
+
+Open a second terminal in the main project folder:
+
+```bash
+pnpm install
+pnpm dev
+```
+
+Open the local development application at:
+
+`http://localhost:3000`
+
+**Note:** Localhost is only for local development. To use the deployed application, visit the Live Demo link at the top of this README.
+
+---
+
+## 📂 Project Structure
+
+```text
+briefready/
+│
 ├── app/
 ├── components/
 ├── hooks/
 ├── lib/
 ├── public/
 ├── styles/
+│
+├── screenshots/
+│   ├── Homepage.png
+│   ├── inputpage.jpeg
+│   └── output.jpeg
+│
+├── backend/
+│   └── src/
+│
 ├── package.json
 └── README.md
+```
 
-🔐 Privacy & Security
-BriefReady aims to handle uploaded documents responsibly. Users should review the applicable privacy policy and document-handling practices before uploading sensitive information.
-🚀 Future Enhancements
+---
 
-Multi-language document summarization.
-Advanced AI document analysis.
-Export briefs as PDF.
-Chat with uploaded documents.
-Multiple document comparison.
-Personalized summaries.
+## 🔐 Privacy & Security
 
-👥 Team Syntax Error
-Hackathon Project: BriefReady
+- Keep API keys and environment variables private.
+- Never commit `.env` files to GitHub.
+- Avoid uploading sensitive or confidential documents unless you have reviewed the application's data-handling practices.
 
-Aryan Shelar – Team Leader
-Sarvesh Bhatambrekar – Technical Lead
+---
 
-📌 Project Status
-Currently under development.
-📄 License
-This project is developed as part of a hackathon initiative. Licensing details will be added as the project evolves.
+## 🚀 Future Enhancements
 
-BriefReady – Understand More. Read Less. Be Ready.
+Our planned improvements for the next development phase:
+
+### 1. Smart Requirement Prioritization
+Prioritize critical missing and unclear requirements based on their impact.
+
+### 2. AI-Generated Clarification Questions
+Generate relevant questions to help users clarify project gaps and get better information from clients.
+
+### 3. Interactive Project Brief Generator
+Generate a structured project brief covering objectives, features, deliverables, constraints, and responsibilities.
+
+---
+
+## 👥 Team Syntax Error
+
+**Hackathon Project – BriefReady**
+
+- **Aryan Shelar** – Team Leader
+- **Sarvesh Bhatambrekar** – Technical Lead
+
+Built with curiosity, collaboration, and a passion for solving real-world problems.
+
+---
+
+## 📌 Project Status
+
+The core application has been implemented, deployed, and tested with initial user feedback. Further improvements are planned.
+
+## 📄 License
+
+This project was developed as part of a hackathon initiative by Team Syntax Error.
+
+---
+
+<p align="center">
+  <b>BriefReady 🚀</b>
+  <br/>
+  Understand More. Read Less. Be Ready.
+  <br/><br/>
+  <i>Clarity Before Code.</i>
+  <br/><br/>
+  <a href="https://briefready-ochre-eight.vercel.app/">Try BriefReady Now →</a>
+</p>
