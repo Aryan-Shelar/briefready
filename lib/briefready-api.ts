@@ -41,6 +41,6 @@ export async function analyzeRequest(requestText: string): Promise<BriefReadyRes
 export async function analyzeFile(file: File): Promise<BriefReadyResult> {
   const formData = new FormData()
   formData.append('file', file)
-  const response = await fetch(`${API_URL}/api/analyze/file`, { method: 'POST', body: formData })
+  const response = await fetch(`${API_URL}/api/documents/analyze`, { method: 'POST', body: formData })
   return readResponse(response)
 }
