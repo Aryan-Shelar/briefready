@@ -13,6 +13,25 @@ export type BriefReadyResult = {
   originalRequest: string
   findings: BriefFinding[]
   counts: { confirmed: number; unclear: number; missing: number }
+  
+  readiness: {
+    score: number
+    level: string
+    explanation: string
+    risks: {
+      title: string
+      category: 'Unclear' | 'Missing'
+      importance: 'high' | 'medium' | 'low'
+      explanation: string
+      recommendedAction: string
+    }[]
+    nextActions: {
+      action: string
+      reason: string
+      priority: 'high' | 'medium' | 'low'
+    }[]
+  }
+
   vagueTerms: { term: string; reason: string; evidence: string | null }[]
   brief: { sections: { heading: string; items: string[] }[]; note: string }
   checklist: { task: string; sourceEvidence: string | null; completed: boolean }[]
