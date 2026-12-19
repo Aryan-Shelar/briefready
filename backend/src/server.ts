@@ -8,6 +8,8 @@ import { documentsRouter } from './routes/documents.js';
 import { errorHandler } from './middleware/error-handler.js';
 
 const app = express();
+// Trust Render's reverse proxy for correct client IP detection
+app.set('trust proxy', 1);
 
 app.get("/", (_req, res) => {
   res.json({
